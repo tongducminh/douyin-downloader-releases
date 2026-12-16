@@ -1,5 +1,13 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.2.6 (2026-12-16)
+
+- Bấm chuột phải vào một bài trong mục Tải gần đây để phát, mở trong Finder, tạo phụ đề, mở trên Douyin, chép link hay chuyển vào Thùng rác.
+- Menu mặc định của trình duyệt (Tải lại, Tự điền) không còn hiện khi bấm chuột phải trong app; ô nhập chữ vẫn có Cắt, Chép, Dán.
+
+- Right-click a post under Recent Downloads to play it, show it in Finder, make subtitles, open it on Douyin, copy its link or move it to the Trash.
+- The web view's own menu (Reload, AutoFill) no longer appears on a right click in the app; text fields keep Cut, Copy and Paste.
+
 ## 0.2.5 (2026-12-16)
 
 - Khi một video mở đè lên trang (ví dụ bấm một bài trong mục Âm nhạc), cửa sổ Duyệt Douyin ẩn nút Lùi, Tới và Tải lại trang; bấm X trên video để quay lại trang đó.
