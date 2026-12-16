@@ -1,5 +1,17 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.2.8 (2026-12-16)
+
+- Giao diện mới: thanh công cụ gọn một hàng; ô "Mọi loại" nằm cạnh "Mọi lúc" và cách sắp xếp.
+- Khi chọn bài, một thanh nổi ở cuối màn Kênh cho Bỏ chọn, Tạo phụ đề và Tải các bài đã chọn.
+- Khung chi tiết bên phải (⌘I, hoặc nút ⓘ trên thanh công cụ): ảnh bìa, chú thích đầy đủ, ngày đăng, lượt thích, bình luận, trạng thái trên máy và các nút Mở, Hiện trong Finder, Tải bài này.
+- Thông tin kênh nằm trong một thẻ bo góc; thanh bên có thẻ dung lượng cho biết đã tải bao nhiêu và ổ đĩa còn trống bao nhiêu.
+
+- A new look: a single-row toolbar, with All Types beside the date and sort menus.
+- Chosen posts get a floating bar at the foot of the channel screen with Deselect, Make Subtitles and Download.
+- A details pane on the right (⌘I, or the ⓘ button in the toolbar): the cover, the whole caption, date, likes, comments, how the post stands on this computer, and Open, Show in Finder and Download This Post.
+- The channel's header is a rounded card, and the sidebar's storage card shows what the downloads take and how much space is left.
+
 ## 0.2.7 (2026-12-16)
 
 - Bấm "Tải video này" trong cửa sổ Duyệt Douyin, nút đổi ngay thành "Đang chờ tải…" trong lúc app đọc link, rồi tô dần theo phần trăm khi tải.
