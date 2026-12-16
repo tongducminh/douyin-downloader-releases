@@ -1,5 +1,11 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.2.7 (2026-12-16)
+
+- Bấm "Tải video này" trong cửa sổ Duyệt Douyin, nút đổi ngay thành "Đang chờ tải…" trong lúc app đọc link, rồi tô dần theo phần trăm khi tải.
+
+- Clicking Download This Video in the Browse Douyin window now shows Waiting to Download… at once while the app reads the link, then fills with the percentage as it downloads.
+
 ## 0.2.6 (2026-12-16)
 
 - Bấm chuột phải vào một bài trong mục Tải gần đây để phát, mở trong Finder, tạo phụ đề, mở trên Douyin, chép link hay chuyển vào Thùng rác.
