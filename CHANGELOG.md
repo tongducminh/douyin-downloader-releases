@@ -1,5 +1,11 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.2.3 (2026-12-16)
+
+- Cửa sổ Duyệt Douyin có nút Lùi, Tới và Tải lại trang ở đầu hàng nút.
+
+- The Browse Douyin window has Back, Forward and Reload Page buttons at the start of its bar.
+
 ## 0.2.2 (2026-12-16)
 
 - Sửa lỗi xem thử một số video dài không có tiếng: app không còn chọn bản chỉ có hình của Douyin, khi xem thử lẫn khi tải về, và trình phát tự chuyển sang link khác nếu link đang phát không có tiếng.
