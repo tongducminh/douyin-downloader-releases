@@ -1,0 +1,25 @@
+# Douyin Downloader – Nhật ký thay đổi / Changelog
+
+## 0.2.0 (2026-12-16)
+
+- App tự kiểm tra bản mới mỗi ngày một lần. Khi có bản mới, bạn xem được có gì thay đổi rồi bấm một nút để cập nhật. Cũng có thể tự kiểm tra trong menu Douyin Downloader hoặc trong Cài đặt.
+- Lần đầu mở app sẽ hỏi bạn chọn ngôn ngữ và có muốn nhận thông báo không.
+- App báo cho bạn khi tải xong hoặc làm xong phụ đề trong lúc bạn đang dùng app khác. Bật hoặc tắt trong Cài đặt › Thông báo.
+- Tên thư mục và tên file gọn hơn: mỗi kênh một thư mục, mỗi video một file có ngày và tiêu đề ngắn, mỗi album một thư mục riêng. Các bài đã tải trước đây được tự đổi sang cách đặt tên mới.
+- Cửa sổ Duyệt Douyin có thêm các nút Tải kênh này, Lưu kênh, Chép link video và Chép link kênh.
+- Khi máy chủ của Douyin phát video quá chậm, app tự chuyển sang máy chủ khác và tải tiếp phần còn lại, không tải lại từ đầu.
+- Dòng dung lượng ở cuối thanh bên đổi tên thành "Đã tải về máy", và báo bằng màu cam khi ổ đĩa sắp đầy.
+- Nút đồng hồ trong ô dán link mở danh sách link đã dán gần đây, ghi rõ tên kênh hoặc tiêu đề video.
+- Mở kênh nhanh hơn khi Douyin chậm trả lời, và đầu trang ghi "Đang mở kênh…" trong lúc chờ.
+- Sửa lỗi trang Cài đặt tự cuộn khi đổi dịch vụ dịch, và bỏ nút Huỷ tải bị trùng ở màn Tải xuống.
+
+- The app checks for a new version once a day. When there is one, you can see what changed and update with one click. You can also check from the Douyin Downloader menu or in Settings.
+- On first launch, the app asks for your language and whether you want notifications.
+- The app tells you when downloads or subtitles finish while you are using another app. Turn this on or off in Settings › Notifications.
+- Simpler folder and file names: one folder per channel, one file per video with its date and a short title, and one folder per album. Posts you downloaded before are renamed to match.
+- The Browse Douyin window has new buttons: Download This Channel, Save Channel, Copy Video Link and Copy Channel Link.
+- When a Douyin server sends a video too slowly, the app switches to another server and downloads only the rest.
+- The storage line at the bottom of the sidebar is now called "Downloaded", and turns orange when the disk is nearly full.
+- The clock button in the link box lists the links you pasted lately, with the channel name or video title.
+- Channels open faster when Douyin is slow to answer, and the header says "Opening Channel…" while you wait.
+- Fixed Settings jumping when you change the translation service, and removed the duplicate Cancel button on the Downloads screen.
