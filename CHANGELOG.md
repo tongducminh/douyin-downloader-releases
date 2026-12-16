@@ -1,5 +1,13 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.1 (2026-12-17)
+
+- Lịch sử tải có nút "Kiểm tra còn trên Douyin": chọn bài rồi bấm, app hỏi Douyin từng bài và đánh dấu những bài đã bị gỡ (tác giả xoá, để riêng tư hoặc bị chặn). Các bài đó có thẻ lọc riêng "Đã gỡ khỏi Douyin"; file trên máy vẫn giữ nguyên.
+- Bài đã xoá khỏi máy ghi rõ "Đã xoá khỏi máy".
+
+- Download History can Check on Douyin: select posts and the app asks Douyin about each one, marking those taken down (deleted by their author, made private or blocked). They get their own Gone from Douyin tab; the files on this computer are kept.
+- Posts deleted from this computer now say so plainly.
+
 ## 0.3.0 (2026-12-17)
 
 - Mục mới "Bài đã thích" ở thanh bên: xem và tải các bài bạn đã thả tim trên Douyin. Mỗi bài được lưu vào thư mục kênh của tác giả, như khi tải từ trang kênh.
