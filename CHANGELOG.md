@@ -1,5 +1,17 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.0 (2026-12-17)
+
+- Mục mới "Bài đã thích" ở thanh bên: xem và tải các bài bạn đã thả tim trên Douyin. Mỗi bài được lưu vào thư mục kênh của tác giả, như khi tải từ trang kênh.
+- Tải nhạc của bài: bấm chuột phải vào bài, chọn "Tải nhạc". Khung chi tiết ghi tên bài hát và ca sĩ; file xuất bảng bài đăng có thêm hai cột này.
+- Tự kiểm tra bài mới (Cài đặt > Chạy nền): mỗi 6 giờ, 12 giờ hoặc mỗi ngày, app xem lần lượt các kênh đã lưu rồi báo một lần có bao nhiêu bài mới. Mặc định tắt.
+- Đóng cửa sổ có thể thu app xuống thanh menu (khay hệ thống trên Windows): việc tải và kiểm tra bài mới vẫn chạy; mở lại app từ biểu tượng đó.
+
+- New Liked Posts in the sidebar: see and download the posts you liked on Douyin. Each post is saved in its author's channel folder, as when downloading from the channel.
+- Download a post's music: right-click a post and choose Download Music. Details show the song and artist, and exported post tables gain those two columns.
+- Check for new posts on a schedule (Settings > In the Background): every 6 hours, 12 hours or every day, the app looks at each saved channel and tells you once how many posts are new. Off by default.
+- Closing the window can keep the app in the menu bar (the notification area on Windows): downloads and checks for new posts go on; open the app again from its icon.
+
 ## 0.2.9 (2026-12-17)
 
 - Tạm dừng hay thoát app khi đang tải không còn làm mất phần đã tải: lần sau tải lại bài đó, app tải tiếp từ chỗ đang dở. Phần dở dang được giữ 7 ngày.
