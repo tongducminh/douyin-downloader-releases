@@ -1,5 +1,11 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.2.2 (2026-12-16)
+
+- Sửa lỗi xem thử một số video dài không có tiếng: app không còn chọn bản chỉ có hình của Douyin, khi xem thử lẫn khi tải về, và trình phát tự chuyển sang link khác nếu link đang phát không có tiếng.
+
+- Fixed some long videos playing without sound in the preview: the app no longer picks Douyin's picture-only versions, for previews or downloads, and the player moves to another link when the one playing has no sound.
+
 ## 0.2.1 (2026-12-16)
 
 - Trong lúc lấy danh sách bài của kênh, lưới hiện các thẻ chờ thay vì để trống, và thanh tiến độ chạy ngay từ đầu.
