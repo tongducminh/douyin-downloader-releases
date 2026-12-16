@@ -1,5 +1,11 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.2.5 (2026-12-16)
+
+- Khi một video mở đè lên trang (ví dụ bấm một bài trong mục Âm nhạc), cửa sổ Duyệt Douyin ẩn nút Lùi, Tới và Tải lại trang; bấm X trên video để quay lại trang đó.
+
+- While a video is open over a page (say, a song opened from the Music section), the Browse Douyin window hides Back, Forward and Reload Page; close the video with its X to return to that page.
+
 ## 0.2.4 (2026-12-16)
 
 - Khi bạn bấm vào cửa sổ Duyệt Douyin hoặc mở một video trong đó, video đang phát trong app tự dừng để hai tiếng không chồng lên nhau.
