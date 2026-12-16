@@ -1,5 +1,11 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.2.1 (2026-12-16)
+
+- Trong lúc lấy danh sách bài của kênh, lưới hiện các thẻ chờ thay vì để trống, và thanh tiến độ chạy ngay từ đầu.
+
+- While a channel's posts are being listed, the grid shows placeholder cards instead of staying blank, and the progress bar moves from the start.
+
 ## 0.2.0 (2026-12-16)
 
 - App tự kiểm tra bản mới mỗi ngày một lần. Khi có bản mới, bạn xem được có gì thay đổi rồi bấm một nút để cập nhật. Cũng có thể tự kiểm tra trong menu Douyin Downloader hoặc trong Cài đặt.
