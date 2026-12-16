@@ -1,5 +1,19 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.2.9 (2026-12-17)
+
+- Tạm dừng hay thoát app khi đang tải không còn làm mất phần đã tải: lần sau tải lại bài đó, app tải tiếp từ chỗ đang dở. Phần dở dang được giữ 7 ngày.
+- Kênh đổi tên thì thư mục của kênh trên máy cũng đổi theo, không tách thành hai thư mục.
+- Rê chuột vào một kênh ở thanh bên để xem đã tải bao nhiêu bài và chiếm bao nhiêu dung lượng.
+- Thẻ Lỗi ở màn Tải xuống gom bài theo lý do, mỗi nhóm có lời giải thích và nút xử lý: Thử lại, Mở Douyin hoặc Chọn thư mục khác.
+- Chất lượng "Cao nhất" bỏ qua bản H.266 mà nhiều trình phát chưa mở được.
+
+- Pausing or quitting during a download no longer throws away what has arrived: download the post again and it carries on where it stopped. Unfinished parts are kept for 7 days.
+- When a channel changes its name, its folder on disk is renamed too instead of splitting in two.
+- Hover over a channel in the sidebar to see how many of its posts are downloaded and how much space they take.
+- The Failed tab of Downloads groups posts by cause, each group with an explanation and the action that helps: Try Again, Open Douyin or Choose Another Folder.
+- Best quality skips H.266 versions, which many players cannot open yet.
+
 ## 0.2.8 (2026-12-16)
 
 - Giao diện mới: thanh công cụ gọn một hàng; ô "Mọi loại" nằm cạnh "Mọi lúc" và cách sắp xếp.
