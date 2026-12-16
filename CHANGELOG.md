@@ -1,5 +1,15 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.2.4 (2026-12-16)
+
+- Khi bạn bấm vào cửa sổ Duyệt Douyin hoặc mở một video trong đó, video đang phát trong app tự dừng để hai tiếng không chồng lên nhau.
+- Cửa sổ Duyệt Douyin nhẹ hơn: app không còn liên tục hỏi màu của trang trong lúc bạn cuộn và xem.
+- Nút Kiểm tra bản mới hiện "Đang kiểm tra…" trong lúc chờ trả lời.
+
+- Clicking the Browse Douyin window or opening a video in it pauses the video playing in the app, so the two never play over each other.
+- The Browse Douyin window is lighter: the app no longer keeps asking the page for its color while you scroll and watch.
+- The Check for Updates button shows "Checking…" while it waits for an answer.
+
 ## 0.2.3 (2026-12-16)
 
 - Cửa sổ Duyệt Douyin có nút Lùi, Tới và Tải lại trang ở đầu hàng nút.
