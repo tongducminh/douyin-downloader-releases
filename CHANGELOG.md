@@ -1,5 +1,13 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.3 (2026-12-17)
+
+- Xem trước bài chưa tải: máy chủ Douyin nào sau 6 giây chưa phát được thì app tự chuyển sang máy chủ khác; hết đường thì báo rõ thay vì quay vòng mãi.
+- Trình xem có nút Lặp lại (phím L) ở cột nút bên phải: bật lên thì video tự phát lại khi hết, và app nhớ lựa chọn cho các lần xem sau.
+
+- Previewing a post not downloaded yet: when a Douyin server has not started playing after 6 seconds, the app moves to another server, and says so plainly when none plays instead of spinning on.
+- The player has a Replay button (L) in its side column: when it is on, videos start again when they end, and the app remembers the choice.
+
 ## 0.3.2 (2026-12-17)
 
 - Kênh có trên 500 bài: trước khi lấy danh sách, app hỏi lấy bài trong 30 ngày, 6 tháng, 1 năm hay tất cả, để danh sách hiện nhanh và Douyin ít đòi xác minh. Muốn xem thêm thì bấm "Lấy các bài cũ hơn".
