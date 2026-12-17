@@ -1,5 +1,11 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.11 (2026-12-17)
+
+- Cửa sổ chính mở ở cỡ 1920×1080, giữa màn hình; màn hình nhỏ hơn thì cửa sổ vừa khít phần màn hình còn trống.
+
+- The main window opens at 1920×1080 in the middle of the screen; on a smaller screen it fills the free part of the screen.
+
 ## 0.3.10 (2026-12-17)
 
 - Cửa sổ Duyệt Douyin: hàng nút không còn có lúc bị trang Douyin che mất khi mở video; thanh trên tự xếp lại nếu chưa đúng chiều cao.
