@@ -1,5 +1,15 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.6 (2026-12-17)
+
+- Cửa sổ Duyệt Douyin có ô địa chỉ: xem trang đang mở, bấm vào để chép link, hoặc dán một link Douyin rồi bấm Enter để mở. Link ngoài Douyin không mở.
+- Thanh trên cửa sổ Duyệt Douyin chia hai hàng, ô địa chỉ ở trên, các nút ở dưới, nên không còn chen nhau ở cửa sổ hẹp.
+- Nút Search của Douyin gọn lại, chữ không còn dính sát mép nút.
+
+- The Browse Douyin window has an address field: see the page shown, click to copy its link, or paste a Douyin link and press Return to open it. Links off Douyin do not open.
+- The bar at the top of Browse Douyin has two rows, the address above and the buttons below, so they no longer crowd a narrow window.
+- Douyin's Search button is tidier: its label no longer runs to the button's edge.
+
 ## 0.3.5 (2026-12-17)
 
 - Không còn báo "Không kiểm tra được bản mới" trong lúc một phiên bản mới vừa ra cho Mac mà bản Windows chưa xong: app coi như chưa có bản mới và kiểm tra lại sau.
