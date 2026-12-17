@@ -1,5 +1,11 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.10 (2026-12-17)
+
+- Cửa sổ Duyệt Douyin: hàng nút không còn có lúc bị trang Douyin che mất khi mở video; thanh trên tự xếp lại nếu chưa đúng chiều cao.
+
+- Browse Douyin window: the button row no longer ends up hidden under the Douyin page when a video opens; the top bar lays itself out again if it is not the right height.
+
 ## 0.3.9 (2026-12-17)
 
 - Trên Mac, khi macOS đang chờ bạn cho phép đọc thư mục tải (sau mỗi lần cập nhật), ô "Đã tải về máy" nói rõ và nhắc bấm Allow, thay vì để thanh bên trống không lý do.
