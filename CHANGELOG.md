@@ -1,5 +1,15 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.13 (2026-12-17)
+
+- Cửa sổ Duyệt Douyin mở ở cỡ 1440×900 giữa màn hình, và nhớ cỡ, vị trí bạn để lần trước.
+- Các trang Tải xuống, Lịch sử tải và Bài đã thích dùng chung khung với trang kênh: khung đầu trang có màu riêng, hàng tab và bộ lọc giống nhau, nội dung trải hết chiều ngang.
+- Bài đã thích mở theo thứ tự mới thích gần đây, chia nhóm theo tháng app thấy bài lần đầu.
+
+- The Browse Douyin window opens at 1440×900 in the middle of the screen, and remembers the size and place you left it at.
+- Downloads, Download History and Liked Posts share the channel page's frame: a tinted header, the same tabs and filters, and full-width content.
+- Liked Posts open in the order you liked them, grouped by the month the app first saw each one.
+
 ## 0.3.12 (2026-12-17)
 
 - Dịch phụ đề bằng Gemini hay OpenAI: AI tự sửa chữ nghe nhầm, không tự thêm "ạ, dạ, nhé"; dòng nào AI bỏ trống, để nguyên tiếng Trung hay tự viết thêm thì app dịch lại dòng đó bằng Google.
