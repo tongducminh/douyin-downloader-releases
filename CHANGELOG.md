@@ -1,5 +1,11 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.9 (2026-12-17)
+
+- Trên Mac, khi macOS đang chờ bạn cho phép đọc thư mục tải (sau mỗi lần cập nhật), ô "Đã tải về máy" nói rõ và nhắc bấm Allow, thay vì để thanh bên trống không lý do.
+
+- On a Mac, while macOS waits for permission to read the download folder (after each update), the Downloaded card says so and asks you to click Allow, instead of leaving the sidebar empty with no reason.
+
 ## 0.3.8 (2026-12-17)
 
 - Cửa sổ Duyệt Douyin chỉ hiện hàng nút khi đang mở video hoặc kênh; ở các trang khác thanh trên gọn còn một hàng.
