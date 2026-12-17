@@ -1,5 +1,15 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.14 (2026-12-17)
+
+- Cửa sổ Duyệt Douyin bỏ lớp hình mờ Douyin vẽ hai bên video dọc; hai bên giờ là nền đen.
+- Mỗi lần mở app, việc đầu tiên app làm là kiểm tra bản mới; có bản mới thì hỏi bạn có cập nhật không.
+- Cửa sổ chính mở ở cỡ 1440×810, giữa màn hình.
+
+- The Browse Douyin window drops the blurred copy Douyin paints on both sides of a portrait video; the sides are now plain black.
+- Each time the app opens, the first thing it does is look for a new version, and asks you if there is one.
+- The main window opens at 1440×810 in the middle of the screen.
+
 ## 0.3.13 (2026-12-17)
 
 - Cửa sổ Duyệt Douyin mở ở cỡ 1440×900 giữa màn hình, và nhớ cỡ, vị trí bạn để lần trước.
