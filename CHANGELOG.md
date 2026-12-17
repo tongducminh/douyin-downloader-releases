@@ -1,5 +1,13 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.15 (2026-12-17)
+
+- Tải nhanh hơn: trước khi tải một video, app thử cùng lúc mọi máy chủ Douyin đưa và tải từ máy chủ nhanh nhất, nhớ máy chủ nhanh trong 10 phút; máy chủ chậm lại giữa chừng thì sau 8 giây (trước là 15 giây) app chuyển sang máy chủ khác.
+- Tải nhiều bài cùng lúc nhanh hơn khoảng 25%: mỗi file có kết nối riêng tới máy chủ thay vì chia chung một kết nối.
+
+- Faster downloads: before a video downloads, the app tries every server Douyin offers at once and downloads from the fastest, remembering fast servers for 10 minutes; a server that slows down midway is left after 8 seconds (was 15).
+- Several posts downloading at once go about 25% faster: each file gets its own connection to the server instead of sharing one.
+
 ## 0.3.14 (2026-12-17)
 
 - Cửa sổ Duyệt Douyin bỏ lớp hình mờ Douyin vẽ hai bên video dọc; hai bên giờ là nền đen.
