@@ -1,5 +1,13 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.4 (2026-12-17)
+
+- Windows: bộ cài mang icon của app, và sau khi cài hay cập nhật thì lối tắt trên màn hình nền hiện đúng icon mới thay vì icon cũ Windows còn giữ.
+- Nhật ký ghi máy chủ và tốc độ tải của từng file, để tìm ra khi một máy chủ Douyin tải chậm.
+
+- Windows: the installer carries the app's icon, and after an install or update the desktop shortcut shows the new icon instead of the old one Windows kept.
+- The log notes each file's server and download speed, to find a slow Douyin server.
+
 ## 0.3.3 (2026-12-17)
 
 - Xem trước bài chưa tải: máy chủ Douyin nào sau 6 giây chưa phát được thì app tự chuyển sang máy chủ khác; hết đường thì báo rõ thay vì quay vòng mãi.
