@@ -1,5 +1,11 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.12 (2026-12-17)
+
+- Dịch phụ đề bằng Gemini hay OpenAI: AI tự sửa chữ nghe nhầm, không tự thêm "ạ, dạ, nhé"; dòng nào AI bỏ trống, để nguyên tiếng Trung hay tự viết thêm thì app dịch lại dòng đó bằng Google.
+
+- Subtitle translation with Gemini or OpenAI: the AI quietly fixes misheard words, and a line the AI leaves empty, in Chinese or padded with its own text is translated again with Google.
+
 ## 0.3.11 (2026-12-17)
 
 - Cửa sổ chính mở ở cỡ 1920×1080, giữa màn hình; màn hình nhỏ hơn thì cửa sổ vừa khít phần màn hình còn trống.
