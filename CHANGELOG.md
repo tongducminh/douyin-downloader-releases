@@ -1,5 +1,15 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.16 (2026-12-17)
+
+- Liệt kê bài nhanh hơn: mỗi trang lấy 50 bài (bài đã thích 20 bài) thay vì 18, và chờ giữa các trang 0,1–1 giây thay vì 1–2 giây; Douyin báo gọi quá nhanh thì app tự chờ rồi hỏi lại trước khi dừng.
+- Đang xem toàn màn hình, bấm ↑ hoặc ↓ đổi sang video khác mà không thoát toàn màn hình.
+- Thẻ bài đã tải xong trong Tải xuống có nút phát ở giữa ảnh bìa, như thẻ trong trang kênh.
+
+- Faster listing: 50 posts a page (20 for liked posts) instead of 18, and 0.1–1 seconds between pages instead of 1–2; when Douyin says the requests come too fast, the app waits and asks again before stopping.
+- In full screen, ↑ or ↓ moves to another video without leaving full screen.
+- A finished download's card in Downloads plays from a button in the middle of its cover, as channel cards do.
+
 ## 0.3.15 (2026-12-17)
 
 - Tải nhanh hơn: trước khi tải một video, app thử cùng lúc mọi máy chủ Douyin đưa và tải từ máy chủ nhanh nhất, nhớ máy chủ nhanh trong 10 phút; máy chủ chậm lại giữa chừng thì sau 8 giây (trước là 15 giây) app chuyển sang máy chủ khác.
