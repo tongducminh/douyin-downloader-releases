@@ -1,5 +1,13 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.2 (2026-12-17)
+
+- Kênh có trên 500 bài: trước khi lấy danh sách, app hỏi lấy bài trong 30 ngày, 6 tháng, 1 năm hay tất cả, để danh sách hiện nhanh và Douyin ít đòi xác minh. Muốn xem thêm thì bấm "Lấy các bài cũ hơn".
+- Khi cập nhật, thanh tiến độ hiện ngay cạnh nút, kèm phần trăm và dung lượng đã tải.
+
+- Channels with more than 500 posts: before listing, the app asks whether to go back 30 days, 6 months, 1 year or all the way, so the list shows quickly and Douyin asks you to verify less. Fetch Older Posts brings in the rest.
+- While updating, a progress bar sits beside the buttons, with the percentage and size downloaded.
+
 ## 0.3.1 (2026-12-17)
 
 - Lịch sử tải có nút "Kiểm tra còn trên Douyin": chọn bài rồi bấm, app hỏi Douyin từng bài và đánh dấu những bài đã bị gỡ (tác giả xoá, để riêng tư hoặc bị chặn). Các bài đó có thẻ lọc riêng "Đã gỡ khỏi Douyin"; file trên máy vẫn giữ nguyên.
