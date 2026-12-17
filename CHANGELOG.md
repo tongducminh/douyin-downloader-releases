@@ -1,5 +1,15 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.8 (2026-12-17)
+
+- Cửa sổ Duyệt Douyin chỉ hiện hàng nút khi đang mở video hoặc kênh; ở các trang khác thanh trên gọn còn một hàng.
+- Trên Windows, các nút Autoplay và Clear Screen trong trình phát của Douyin không còn chồng chữ lên nhau; chỉnh trang Douyin (nút Search, nhãn Clear Screen) giờ chạy cả trên Windows.
+- Link đang dán dở trong ô địa chỉ không còn bị mất khi chuyển sang cửa sổ khác rồi quay lại.
+
+- The Browse Douyin window shows its row of buttons only on a video or a channel; on other pages the top bar is a single row.
+- On Windows, the Autoplay and Clear Screen toggles in Douyin's player no longer run into each other; the app's touches to the Douyin page (the Search button, the Clear Screen label) now apply on Windows too.
+- A link being typed or pasted into the address field is no longer lost when switching to another window and back.
+
 ## 0.3.7 (2026-12-17)
 
 - Lần đầu mở app, màn chào mừng hỏi luôn lưu video tải về ở thư mục nào, thay vì đợi tới lần tải đầu tiên.
