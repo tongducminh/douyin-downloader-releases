@@ -1,5 +1,11 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.5 (2026-12-17)
+
+- Không còn báo "Không kiểm tra được bản mới" trong lúc một phiên bản mới vừa ra cho Mac mà bản Windows chưa xong: app coi như chưa có bản mới và kiểm tra lại sau.
+
+- No more "Couldn't check for updates" while a new version is out for Mac but not yet for Windows: the app treats it as no update yet and looks again later.
+
 ## 0.3.4 (2026-12-17)
 
 - Windows: bộ cài mang icon của app, và sau khi cài hay cập nhật thì lối tắt trên màn hình nền hiện đúng icon mới thay vì icon cũ Windows còn giữ.
