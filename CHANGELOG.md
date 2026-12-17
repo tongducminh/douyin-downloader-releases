@@ -1,5 +1,11 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.7 (2026-12-17)
+
+- Lần đầu mở app, màn chào mừng hỏi luôn lưu video tải về ở thư mục nào, thay vì đợi tới lần tải đầu tiên.
+
+- On first launch, the welcome screen asks where to save downloads, instead of waiting for the first download.
+
 ## 0.3.6 (2026-12-17)
 
 - Cửa sổ Duyệt Douyin có ô địa chỉ: xem trang đang mở, bấm vào để chép link, hoặc dán một link Douyin rồi bấm Enter để mở. Link ngoài Douyin không mở.
