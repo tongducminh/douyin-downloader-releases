@@ -1,14 +1,40 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
-## 0.3.16 (2026-12-17)
+## 0.3.17 (2026-12-18)
 
-- Liệt kê bài nhanh hơn: mỗi trang lấy 50 bài (bài đã thích 20 bài) thay vì 18, và chờ giữa các trang 0,1–1 giây thay vì 1–2 giây; Douyin báo gọi quá nhanh thì app tự chờ rồi hỏi lại trước khi dừng.
+- Tải riêng âm thanh của video thành file .m4a, giữ nguyên chất lượng: bấm chuột phải vào bài chọn Tải âm thanh, hoặc chọn nhiều bài rồi bấm Tải âm thanh. Tải âm thanh không tính là đã tải video.
+- Nhóm Douyin có thêm Bài đã lưu (★) và Xem sau của tài khoản; mỗi bài được tải vào thư mục kênh của tác giả, như Bài đã thích.
+- Thanh menu đầy đủ hơn: menu Đi tới từng trang, Tải âm thanh, Mở thư mục tải, tạm dừng và tiếp tục tải, ba kiểu xem (⌘1–3), Có gì mới; mục nào lúc đó chưa dùng được thì mờ đi. Trên Windows menu sắp theo kiểu Windows.
+- Kênh hàng nghìn bài mở và liệt kê mượt hơn hẳn, cửa sổ không còn đứng hình.
+- Trình duyệt Douyin mở video nhanh hơn: bài mở từ app hay dán vào ô địa chỉ không còn tải lại cả trang; đóng cửa sổ rồi mở lại trong 10 phút thì hiện ngay; lúc chờ tải trang có nền tối thay cho màn trắng.
+- Danh sách kênh hiện ngay khi mở app, kể cả khi macOS còn đang hỏi quyền đọc thư mục tải.
+- Xem video chưa tải của kênh đã lưu không còn báo "Douyin không phát được": khi link cũ hết hạn, app tự lấy link mới.
+- Thanh bên khi có nhiều kênh: chỉ danh sách kênh cuộn, từ 8 kênh có ô lọc kênh, các nhóm thu gọn được, nút Thêm kênh luôn nằm ngay dưới danh sách.
+- Khung chi tiết có biểu tượng cho ngày đăng, lượt thích, bình luận và thời lượng.
+- Liệt kê bài nhanh hơn: mỗi trang lấy 20 bài thay vì 18 và chờ giữa các trang 0,1–1 giây thay vì 1–2 giây; Douyin báo gọi quá nhanh thì app tự chờ rồi hỏi lại trước khi dừng.
+- Mở lại kênh đã lưu thì bài hiện ngay, không phải chờ liệt kê lại từ đầu; app tự kiểm tra bài mới ở nền và thêm lên đầu.
 - Đang xem toàn màn hình, bấm ↑ hoặc ↓ đổi sang video khác mà không thoát toàn màn hình.
 - Thẻ bài đã tải xong trong Tải xuống có nút phát ở giữa ảnh bìa, như thẻ trong trang kênh.
+- Phần đầu trang kênh: chữ nằm dưới thanh tiến độ, đường dẫn thư mục lưu hiện đủ và "Đổi…" xuống dòng riêng.
+- Menu link đã dán gần đây có mục xoá danh sách.
+- Thanh bên có nhóm Douyin riêng: Trình duyệt Douyin (tên mới của Duyệt Douyin) và các danh sách của tài khoản; Thư viện chỉ còn những gì đã có trên máy.
 
-- Faster listing: 50 posts a page (20 for liked posts) instead of 18, and 0.1–1 seconds between pages instead of 1–2; when Douyin says the requests come too fast, the app waits and asks again before stopping.
+- Save only the sound of videos as .m4a files, at their original quality: right-click a post and choose Download Audio, or select several and click Download Audio. Saving the sound does not count as downloading the video.
+- The Douyin group adds the account's Saved Posts (★) and Watch Later; each post goes into its author's channel folder, as Liked Posts do.
+- A fuller menu bar: a Go menu to every page, Download Audio, Open Download Folder, pause and resume downloads, the three views (⌘1–3) and What's New; items that cannot act right now are greyed out. On Windows the menus follow Windows conventions.
+- Channels of thousands of posts open and list far more smoothly, without freezing the window.
+- The Douyin browser opens videos faster: a post opened from the app or pasted into the address field no longer reloads the whole page; closing the window and opening it again within 10 minutes shows it at once; while a page loads it shows a dark background instead of white.
+- The channel list shows as soon as the app opens, even while macOS is still asking for access to the download folder.
+- Watching a not yet downloaded video of a saved channel no longer says Douyin cannot play it: when its old link has expired, the app fetches a fresh one.
+- The sidebar with many channels: only the channel list scrolls, a filter appears from 8 channels, groups fold, and Add Channel always sits right under the list.
+- The details panel shows icons for the post date, likes, comments and duration.
+- Faster listing: 20 posts a page instead of 18, and 0.1–1 seconds between pages instead of 1–2; when Douyin says the requests come too fast, the app waits and asks again before stopping.
+- A saved channel opens at once with its posts instead of being listed again from the start; the app checks for new posts in the background and adds them on top.
 - In full screen, ↑ or ↓ moves to another video without leaving full screen.
 - A finished download's card in Downloads plays from a button in the middle of its cover, as channel cards do.
+- Channel header: the words sit under each progress bar, the save folder shows in full, and "Change…" has its own line.
+- The recent links menu can clear the list.
+- The sidebar has its own Douyin group: the Douyin Browser (formerly Browse Douyin) and the account's lists; Library keeps only what is on this computer.
 
 ## 0.3.15 (2026-12-17)
 
