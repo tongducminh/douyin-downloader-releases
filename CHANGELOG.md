@@ -1,5 +1,19 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.18 (2026-12-18)
+
+- Thêm dòng Trang chủ ở đầu thanh bên và trong menu Đi (⇧⌘H, trên Windows là Alt+Home), để quay về trang chủ từ bất kỳ đâu.
+- Thanh bên sắp xếp rõ ràng hơn: kênh đã lưu nằm trong nhóm Douyin, dưới dòng Kênh. Bấm Kênh để xem mọi kênh dạng thẻ; mũi tên ở cuối dòng và ở mỗi tiêu đề nhóm thu gọn hoặc mở ra, app nhớ lựa chọn này.
+- Bấm chuột phải vào một kênh đã lưu (thẻ kênh hoặc dòng kênh ở thanh bên) để mở menu: mở kênh, kiểm tra bài mới, tải các bài còn thiếu, hiện thư mục của kênh, sao chép link kênh, mở kênh trên trang gốc, hoặc bỏ kênh.
+- Trên Windows, nút Mở giờ mở được video bằng trình phát mặc định, và các chữ trong app dùng đúng tên của Windows, như File Explorer.
+- Sửa lỗi: sau khi chuyển một bài của kênh vào Thùng rác, thẻ bài đó biến mất khỏi lưới thay vì hiện lại là bài chưa tải.
+
+- A Home row at the top of the sidebar and in the Go menu (⇧⌘H, Alt+Home on Windows) brings you back to the home screen from anywhere.
+- A clearer sidebar: saved channels sit inside the Douyin group, under a Channels row. Click Channels to see them all as cards; the arrow at the end of that row and of each group title folds it away or opens it, and the app remembers your choice.
+- Right-click a saved channel (its card or its row in the sidebar) for a menu: open it, check for new posts, download the missing ones, show its folder, copy its link, open it on its site, or remove it.
+- On Windows, the Open button now plays the video in your default player, and the app uses Windows' own names: File Explorer, the Recycle Bin, "on this computer".
+- Fixed: after moving a channel's post to the Trash, its card vanished from the grid instead of showing again as not downloaded.
+
 ## 0.3.17 (2026-12-18)
 
 - Tải riêng âm thanh của video thành file .m4a, giữ nguyên chất lượng: bấm chuột phải vào bài chọn Tải âm thanh, hoặc chọn nhiều bài rồi bấm Tải âm thanh. Tải âm thanh không tính là đã tải video.
