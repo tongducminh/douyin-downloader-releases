@@ -1,5 +1,15 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.26 (2026-12-19)
+
+- Tiêu đề trang và hộp thoại dùng font mới (Bricolage Grotesque), đi kèm app nên máy nào cũng hiện giống nhau; chữ còn lại vẫn dùng font của máy.
+- Thanh bên gọn hơn: các dòng thấp hơn một chút, nhóm Thư viện luôn mở, và một đường kẻ mảnh ngăn các nhóm.
+- Cửa sổ Trình duyệt Douyin có nút về trang chủ, và hai nút lùi, tới ghép thành một cụm: nút lùi tròn và to, nút tới nhỏ nép bên cạnh.
+
+- Page and dialog titles use a new font (Bricolage Grotesque), bundled with the app so every computer shows it the same; all other text keeps your system's font.
+- A tidier sidebar: slightly shorter rows, the Library group always open, and a thin line between the groups.
+- The Douyin Browser window has a Home button, and Back and Forward are joined into one piece: a large round Back button with a smaller Forward button beside it.
+
 ## 0.3.25 (2026-12-19)
 
 - Google Dịch ít khi bắt chờ hơn: app dùng luân phiên ba đường dịch miễn phí của Google, đường này bị tạm chặn thì chuyển ngay sang đường khác, và gửi ít yêu cầu hơn cho cùng một phụ đề.
