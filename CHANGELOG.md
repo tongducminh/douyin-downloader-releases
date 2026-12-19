@@ -1,5 +1,11 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.22 (2026-12-19)
+
+- Phụ đề tạo bằng Whisper không còn những dòng rất dài che nửa khung hình: lời nói liền mạch được cắt thành dòng ngắn, mỗi dòng hiện đúng lúc câu đó được nói. Bản dịch cũng ngắn theo. Phụ đề đã tạo trước đây giữ nguyên; chọn video rồi bấm Tạo phụ đề để làm lại với dòng ngắn.
+
+- Subtitles made with Whisper no longer have very long lines covering half the picture: continuous speech is cut into short lines, each shown when it is spoken. Translations are short too. Subtitles made earlier stay as they are; select the videos and click Create Subtitles to remake them with short lines.
+
 ## 0.3.21 (2026-12-19)
 
 - Menu phụ đề (CC) có thêm Vị trí "Dải tối dưới hình": phụ đề nằm trong một dải tối riêng dưới video, video nhỏ lại một chút, nên phụ đề không bao giờ đè lên chữ có sẵn trong video. Dải chỉ hiện khi đang bật phụ đề.
