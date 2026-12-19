@@ -1,5 +1,21 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.20 (2026-12-19)
+
+- Thanh bên mới dạng tấm nổi, dòng đang chọn nổi lên rõ hơn. Kéo mép phải của thanh bên để đổi độ rộng (bấm đúp để về như cũ); app nhớ độ rộng đã chọn. Ô dán link luôn nằm ở đầu khi cuộn.
+- Tình trạng đăng nhập nằm ngay ở tiêu đề nhóm Douyin, nên không còn lẫn với trang khác; khi chưa đăng nhập, nhóm có dòng Đăng nhập Douyin ngay dưới trình duyệt.
+- Trong trình phát, video chưa tải có nút "Tải + phụ đề": app tải video rồi tạo phụ đề theo ngôn ngữ trong Cài đặt, và phụ đề hiện ngay trong trình phát khi xong, không phải mở lại.
+- Menu phụ đề (CC) có thêm Vị trí: Dưới / Trên, để phụ đề không đè lên chữ có sẵn trong video. App nhớ lựa chọn này.
+- Bản dịch bằng Gemini hoặc OpenAI được giữ lại như bản dịch của Google, nên tạo lại phụ đề cho cùng video không phải dịch lại.
+- Trang Bộ nhớ ghi "Bài nặng nhất" khi chỉ có một bài.
+
+- A new sidebar: a floating panel where the selected row stands out more. Drag its right edge to change its width (double-click to reset); the app remembers the width. The link box stays at the top as you scroll.
+- Whether you're signed in now shows in the Douyin group's title, so it can't be mistaken for another site; signed out, the group offers Sign In to Douyin right under its browser.
+- In the player, a video you haven't downloaded has "Download + Subtitles": the app downloads it, makes subtitles in the languages set in Settings, and shows them in the player as soon as they're ready, without reopening it.
+- The subtitles (CC) menu has Position: Bottom / Top, so subtitles don't cover text already in the video. The app remembers the choice.
+- Translations made with Gemini or OpenAI are kept like Google's, so making subtitles again for the same video doesn't translate it again.
+- The Storage page says "Largest Post" when there is only one.
+
 ## 0.3.19 (2026-12-19)
 
 - Trình phát mới: video và ảnh chiếm trọn cửa sổ, bài dọc hoặc vuông có nền màu mờ theo khung hình. Các nút phát, tua, âm lượng, lặp, phần, trang album, phụ đề và toàn màn hình nằm trong một thanh nổi, tự ẩn khi đang xem. Toàn màn hình giữ nguyên khi chuyển sang bài khác.
