@@ -1,5 +1,13 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.21 (2026-12-19)
+
+- Menu phụ đề (CC) có thêm Vị trí "Dải tối dưới hình": phụ đề nằm trong một dải tối riêng dưới video, video nhỏ lại một chút, nên phụ đề không bao giờ đè lên chữ có sẵn trong video. Dải chỉ hiện khi đang bật phụ đề.
+- Khi Google Dịch tạm từ chối giữa lúc dịch phụ đề trong trình phát, app báo khi nào thử lại được thay vì quay mãi ở "Đang dịch".
+
+- The subtitle (CC) menu's Position has "Dark Strip Below Video": subtitles sit in a dark strip of their own under the video, which shrinks a little, so they never cover text already in the video. The strip shows only while subtitles are on.
+- When Google Translate starts refusing partway through translating subtitles in the player, the app says when to try again instead of spinning on "Translating".
+
 ## 0.3.20 (2026-12-19)
 
 - Thanh bên mới dạng tấm nổi, dòng đang chọn nổi lên rõ hơn. Kéo mép phải của thanh bên để đổi độ rộng (bấm đúp để về như cũ); app nhớ độ rộng đã chọn. Ô dán link luôn nằm ở đầu khi cuộn.
