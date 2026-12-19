@@ -1,5 +1,21 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.27 (2026-12-19)
+
+- Phụ đề giờ mặc định nằm trong dải tối dưới hình. Dải cao hơn, chứa cả phụ đề lẫn thanh điều khiển, nên phụ đề không còn nhảy lên đè hình; câu dài thì chữ tự nhỏ lại cho vừa.
+- Menu nút CC có thêm "Dịch lại": dịch lại phụ đề đã có bằng dịch vụ đang chọn trong Cài đặt, ví dụ sau khi chuyển sang Gemini. Chỉ mất vài giây, không phải chép lời lại.
+- Cửa sổ Trình duyệt Douyin có nút "Xem trong app": khi video trên trang Douyin hay đứng hình, bấm để xem bằng trình phát của app.
+- Hai nút lùi, tới trên thanh công cụ của cửa sổ chính ghép thành một cụm như ở cửa sổ Trình duyệt, kèm nút về Trang chủ.
+- Trợ giúp › Có gì mới có nút "Xem tất cả các bản" để đọc lại mọi lần cập nhật.
+- Nút tải trên thanh công cụ không còn lệch nhẹ khỏi vòng tiến độ.
+
+- Subtitles now sit in the dark strip below the picture by default. The strip is taller and holds both the subtitles and the controls, so subtitles no longer jump up over the picture; a long line gets smaller text to fit.
+- The CC button's menu has Translate Again: it translates existing subtitles again with the service chosen in Settings, for example after switching to Gemini. It takes a few seconds and doesn't transcribe the video again.
+- The Douyin Browser window has a Watch in App button: when a video on the Douyin page keeps stalling, press it to watch in the app's own player.
+- Back and Forward in the main window's toolbar are joined into one piece, as in the Browser window, with a Home button beside them.
+- Help › What's New has a Show All Versions button to read every update again.
+- The toolbar's download button no longer sits slightly off its progress ring.
+
 ## 0.3.26 (2026-12-19)
 
 - Tiêu đề trang và hộp thoại dùng font mới (Bricolage Grotesque), đi kèm app nên máy nào cũng hiện giống nhau; chữ còn lại vẫn dùng font của máy.
