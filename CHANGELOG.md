@@ -1,5 +1,29 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.19 (2026-12-19)
+
+- Trình phát mới: video và ảnh chiếm trọn cửa sổ, bài dọc hoặc vuông có nền màu mờ theo khung hình. Các nút phát, tua, âm lượng, lặp, phần, trang album, phụ đề và toàn màn hình nằm trong một thanh nổi, tự ẩn khi đang xem. Toàn màn hình giữ nguyên khi chuyển sang bài khác.
+- Trang Bộ nhớ mới: bấm thẻ dung lượng ở thanh bên để xem tổng dung lượng, phần ổ đĩa còn trống, các kênh xếp theo dung lượng và 20 bài nặng nhất. Có thể chuyển thư mục của một kênh, hoặc tất cả, vào Thùng rác sau một bước xác nhận ghi rõ số bài và dung lượng; Lịch sử vẫn giữ các bài đó để tải lại, và kênh đã lưu vẫn còn.
+- Chất lượng video Douyin có thêm các mức 1080P, 720P và 540P bên cạnh Cao nhất: app lấy bản cao nhất tới mức đã chọn, bài không có mức đó thì lấy mức gần nhất. Mức Tiết kiệm cũ được chuyển thành 1080P.
+- Khi trình phát đang mở, nút đóng của cửa sổ (nút đỏ trên Mac, nút X trên Windows) chỉ đóng trình phát và quay về danh sách, giống nút đóng của trình phát.
+- Nút "Tải + phụ đề" trong cửa sổ duyệt cho chọn ngôn ngữ phụ đề muốn giữ; phụ đề gốc được ưu tiên hơn bản dịch máy.
+- Bài đã xoá trong Lịch sử có nút Tải lại dùng được ngay, hiện trạng thái Chờ tải / Đang tải… trong lúc tải; các thao tác nhiều bài chuyển sang thanh chọn nổi giống trang kênh.
+- Video có nhiều phần phát được lần lượt từng phần đã tải, kèm phụ đề riêng của mỗi phần.
+- Sửa lỗi: nút ▶ trong Lịch sử đôi khi mở nhầm bài khác; bấm đúp nút phát làm trình phát đóng ngay; dán link khi đang có chữ tìm kiếm cũ làm bài vừa dán bị ẩn; chọn Dán trong menu Sửa không mở link; nút "Tạo phụ đề" không hiện sau khi tải trong trình phát; nhãn "Lỗi phụ đề" cũ còn sau khi tải lại.
+- Trên Windows: bấm đúp vào nút trên thẻ không còn mở thêm trình phát của hệ thống, các nút trên thanh công cụ bấm được ổn định, trình phát toàn màn hình che cả thanh menu, và Dừng tạo phụ đề có tác dụng ngay.
+- Trên Mac: thanh bên không còn cuộn xuống dưới các nút đỏ, vàng, xanh của cửa sổ.
+
+- A new player: the video or photos fill the window, with a soft glow of the frame beside portrait and square posts. Play, seek, volume, loop, parts, album pages, subtitles and full screen sit in a floating strip that hides while you watch. Full screen stays on as you move between posts.
+- A new Storage page: click the storage card in the sidebar to see the total, how full the disk is, channels by size and the 20 largest posts. Move one channel's folder, or all of them, to the Trash after a confirmation that gives the count and size; History keeps those posts so you can download them again, and saved channels stay.
+- Douyin video quality now offers 1080P, 720P and 540P besides Highest: the app takes the best version up to the level chosen, or the nearest one when a post has none. The old Saver choice becomes 1080P.
+- While the player is open, the window's close button (the red one on the Mac, X on Windows) closes just the player and takes you back to the list, like the player's own close button.
+- "Download + Subtitles" in the browse window asks which subtitle languages to keep, and prefers the original tracks over machine translation.
+- Deleted posts in History have a working Download Again button that shows Waiting / Downloading… while it runs; actions on several posts move to the same floating selection bar the channel pages use.
+- A video in several parts plays each downloaded part in turn, each with its own subtitles.
+- Fixed: ▶ in History sometimes opened a different post; double-clicking play closed the player at once; pasting a link while an old search was typed hid the pasted post; Paste in the Edit menu didn't open a link; "Create Subtitles" didn't appear after downloading from the player; an old "Subtitles failed" label stayed after downloading again.
+- On Windows: double-clicking a card's button no longer also opens the system player, toolbar buttons respond reliably, the full-screen player covers the menu bar, and Stop Creating Subtitles takes effect at once.
+- On the Mac: the sidebar no longer scrolls under the window's red, yellow and green buttons.
+
 ## 0.3.18 (2026-12-18)
 
 - Thêm dòng Trang chủ ở đầu thanh bên và trong menu Đi (⇧⌘H, trên Windows là Alt+Home), để quay về trang chủ từ bất kỳ đâu.
