@@ -1,5 +1,15 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.23 (2026-12-19)
+
+- Thanh bên gọn hơn: ô dung lượng và Cài đặt luôn ở đáy, không bị đẩy khuất khi danh sách dài; số kênh đã lưu hiện rõ trong một ô nhỏ, kể cả khi danh sách đang mở; thẻ "Đang xem trên Douyin" nằm ngay dưới Trình duyệt Douyin; Thêm kênh nằm ngay sau nhóm cuối.
+- Video đứng hình giữa chừng được xử lý tự động: trong trình phát của app, video chờ dữ liệu quá 8 giây thì chuyển sang link khác và phát tiếp đúng chỗ; trong cửa sổ Trình duyệt Douyin, video đứng yên vài giây thì được tua nhích để chạy lại.
+- Thông báo nhanh (như "Bạn đang dùng bản mới nhất") to và rõ hơn, hiện ở giữa phía trên nội dung, có dấu màu cho thành công hay lỗi.
+
+- A tidier sidebar: storage and Settings stay at the bottom instead of being pushed out of view by long lists; the number of saved channels shows clearly in a small capsule, also while the list is open; "Viewing on Douyin" sits right under Douyin Browser; Add Channel follows the last group.
+- Videos that freeze midway recover by themselves: in the app's player, a video waiting for data for more than 8 seconds moves to another link and carries on from the same moment; in the Douyin browser window, a video standing still for a few seconds is nudged to play again.
+- Short notices (such as "You're using the latest version") are larger and clearer, shown centred above the content, with a coloured mark for success or failure.
+
 ## 0.3.22 (2026-12-19)
 
 - Phụ đề tạo bằng Whisper không còn những dòng rất dài che nửa khung hình: lời nói liền mạch được cắt thành dòng ngắn, mỗi dòng hiện đúng lúc câu đó được nói. Bản dịch cũng ngắn theo. Phụ đề đã tạo trước đây giữ nguyên; chọn video rồi bấm Tạo phụ đề để làm lại với dòng ngắn.
