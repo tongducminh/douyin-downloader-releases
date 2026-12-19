@@ -8,8 +8,9 @@
 - Khi trình phát đang mở, nút đóng của cửa sổ (nút đỏ trên Mac, nút X trên Windows) chỉ đóng trình phát và quay về danh sách, giống nút đóng của trình phát.
 - Nút "Tải + phụ đề" trong cửa sổ duyệt cho chọn ngôn ngữ phụ đề muốn giữ; phụ đề gốc được ưu tiên hơn bản dịch máy.
 - Bài đã xoá trong Lịch sử có nút Tải lại dùng được ngay, hiện trạng thái Chờ tải / Đang tải… trong lúc tải; các thao tác nhiều bài chuyển sang thanh chọn nổi giống trang kênh.
+- Mục Tải xuống ở thanh bên hiện một nhãn xanh có mũi tên và số bài đã xong trong lúc đang tải; trong Tải gần đây, bài đã bị xoá khỏi máy ghi rõ "Đã xoá" thay vì chỉ làm xám ảnh. Nút "Xoá danh sách" làm trống mục Tải gần đây mà không động tới file hay Lịch sử tải.
 - Video có nhiều phần phát được lần lượt từng phần đã tải, kèm phụ đề riêng của mỗi phần.
-- Sửa lỗi: nút ▶ trong Lịch sử đôi khi mở nhầm bài khác; bấm đúp nút phát làm trình phát đóng ngay; dán link khi đang có chữ tìm kiếm cũ làm bài vừa dán bị ẩn; chọn Dán trong menu Sửa không mở link; nút "Tạo phụ đề" không hiện sau khi tải trong trình phát; nhãn "Lỗi phụ đề" cũ còn sau khi tải lại.
+- Sửa lỗi: nút ▶ trong Lịch sử đôi khi mở nhầm bài khác; bấm đúp nút phát làm trình phát đóng ngay; dán link khi đang có chữ tìm kiếm cũ làm bài vừa dán bị ẩn; chọn Dán trong menu Sửa không mở link; nút "Tạo phụ đề" không hiện sau khi tải trong trình phát; nhãn "Lỗi phụ đề" cũ còn sau khi tải lại; bấm Phát khi video đã chạy hết không phát lại từ đầu.
 - Trên Windows: bấm đúp vào nút trên thẻ không còn mở thêm trình phát của hệ thống, các nút trên thanh công cụ bấm được ổn định, trình phát toàn màn hình che cả thanh menu, và Dừng tạo phụ đề có tác dụng ngay.
 - Trên Mac: thanh bên không còn cuộn xuống dưới các nút đỏ, vàng, xanh của cửa sổ.
 
@@ -19,8 +20,9 @@
 - While the player is open, the window's close button (the red one on the Mac, X on Windows) closes just the player and takes you back to the list, like the player's own close button.
 - "Download + Subtitles" in the browse window asks which subtitle languages to keep, and prefers the original tracks over machine translation.
 - Deleted posts in History have a working Download Again button that shows Waiting / Downloading… while it runs; actions on several posts move to the same floating selection bar the channel pages use.
+- While downloads run, Downloads in the sidebar shows a blue badge with an arrow and how many are done; in Recent downloads, a post deleted from your computer says "Deleted" instead of only greying its cover. "Clear List" empties Recent Downloads without touching the files or Download History.
 - A video in several parts plays each downloaded part in turn, each with its own subtitles.
-- Fixed: ▶ in History sometimes opened a different post; double-clicking play closed the player at once; pasting a link while an old search was typed hid the pasted post; Paste in the Edit menu didn't open a link; "Create Subtitles" didn't appear after downloading from the player; an old "Subtitles failed" label stayed after downloading again.
+- Fixed: ▶ in History sometimes opened a different post; double-clicking play closed the player at once; pasting a link while an old search was typed hid the pasted post; Paste in the Edit menu didn't open a link; "Create Subtitles" didn't appear after downloading from the player; an old "Subtitles failed" label stayed after downloading again; pressing Play at the end of a video didn't start it again.
 - On Windows: double-clicking a card's button no longer also opens the system player, toolbar buttons respond reliably, the full-screen player covers the menu bar, and Stop Creating Subtitles takes effect at once.
 - On the Mac: the sidebar no longer scrolls under the window's red, yellow and green buttons.
 
