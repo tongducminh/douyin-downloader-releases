@@ -1,5 +1,11 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.24 (2026-12-19)
+
+- Thanh bên và Cài đặt hiện tên tài khoản Douyin đang đăng nhập, thay cho chữ "Đã đăng nhập". Trong Cài đặt, mỗi tài khoản là một dòng cùng kiểu với nút "Đăng xuất".
+
+- The sidebar and Settings show the name of the signed-in Douyin account instead of just "Signed in". In Settings, each account has the same kind of row with a "Sign Out" button.
+
 ## 0.3.23 (2026-12-19)
 
 - Thanh bên gọn hơn: ô dung lượng và Cài đặt luôn ở đáy, không bị đẩy khuất khi danh sách dài; số kênh đã lưu hiện rõ trong một ô nhỏ, kể cả khi danh sách đang mở; thẻ "Đang xem trên Douyin" nằm ngay dưới Trình duyệt Douyin; Thêm kênh nằm ngay sau nhóm cuối.
