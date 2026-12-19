@@ -1,5 +1,11 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.25 (2026-12-19)
+
+- Google Dịch ít khi bắt chờ hơn: app dùng luân phiên ba đường dịch miễn phí của Google, đường này bị tạm chặn thì chuyển ngay sang đường khác, và gửi ít yêu cầu hơn cho cùng một phụ đề.
+
+- Google Translate makes you wait much less often: the app takes turns on three free Google translation routes, moves on at once when one is briefly blocked, and sends fewer requests for the same subtitles.
+
 ## 0.3.24 (2026-12-19)
 
 - Thanh bên và Cài đặt hiện tên tài khoản Douyin đang đăng nhập, thay cho chữ "Đã đăng nhập". Trong Cài đặt, mỗi tài khoản là một dòng cùng kiểu với nút "Đăng xuất".
