@@ -1,5 +1,13 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.28 (2026-12-20)
+
+- Thanh bên gọn hơn, không còn gì thu gọn hay xổ ra: các nhóm luôn mở, và bấm "Kênh đã lưu" là mở trang các kênh.
+- Thẻ kênh ghi tổng số bài và tổng lượt thích của kênh thay cho giờ liệt kê, và dòng tiến độ có thêm dung lượng đã tải. Kênh lưu từ trước có lượt thích sau lần làm mới kế tiếp.
+
+- A simpler sidebar where nothing folds: the groups always show, and Saved Channels opens the page of channels.
+- Channel cards show the channel's post and like counts instead of when it was listed, and the progress line adds the space on disk. Channels saved earlier get their likes at their next refresh.
+
 ## 0.3.27 (2026-12-19)
 
 - Phụ đề giờ mặc định nằm trong dải tối dưới hình. Dải cao hơn, chứa cả phụ đề lẫn thanh điều khiển, nên phụ đề không còn nhảy lên đè hình; câu dài thì chữ tự nhỏ lại cho vừa.
