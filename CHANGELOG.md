@@ -1,5 +1,31 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.29 (2026-12-24)
+
+- Mỗi bài tải riêng được từng thứ: video, âm thanh, nhạc gốc, phụ đề, phụ đề dịch hay ảnh bìa, từ nút "Tải thêm" trên thanh công cụ, trong trình phát và trên thanh chọn nhiều bài.
+- Phụ đề tải được mà không cần tải video, theo đúng ngôn ngữ của video chứ không chỉ tiếng Trung. Phụ đề, âm thanh hay ảnh bìa tải trước vẫn giữ đúng tên khi tải video sau.
+- Các mục trong thanh bên thu gọn được, và app nhớ mục nào đang thu gọn.
+- Cài đặt chia thành các thẻ, có mục lục bên trái để nhảy nhanh tới từng phần.
+- Tải ổn định hơn: video dài không còn bị dừng ở phút thứ 15, tải tiếp sau khi tạm dừng chỉ nối vào đúng file cũ, và lần thử lại nào đã tải thêm được dữ liệu thì không bị tính là lỗi.
+- Máy được giữ thức khi đang tải (tắt được trong Cài đặt), và có thể chọn cho máy ngủ hoặc thoát app khi đã tải xong hết.
+- Trình phát có nút chọn chất lượng, kèm chế độ Tự động. Đổi chất lượng giữa chừng vẫn xem tiếp đúng chỗ, và thanh thời gian cho thấy phần video đã tải tới đâu.
+- Bấm tiêu đề hoặc nút ⌄ trong trình phát để đọc trọn chú thích của bài, giữ nguyên xuống dòng. Nền quanh video giờ là một lớp tối mờ, đứng yên.
+- Danh sách bài đã thích và bộ sưu tập của tài khoản được lưu lại: lần sau mở ra ngay, rồi app tự kiểm tra bài mới ở nền. Lần đọc đầu tiên báo rõ đang đọc tới đâu. Mặc định xếp theo thứ tự bạn đã thêm.
+- Nhẹ và nhanh hơn nhiều: danh sách hàng nghìn bài cuộn mượt, app dùng ít bộ nhớ và CPU hơn hẳn, và mở app không còn phải tải trang web.
+- Các menu chọn trên thanh lọc không còn tràn dài khi cửa sổ hẹp.
+
+- Each post can download one thing at a time: video, audio, original music, subtitles, translated subtitles or cover, from Download More on the toolbar, in the player and on the multi-select bar.
+- Subtitles download without the video, in the video's own language rather than only Chinese. Subtitles, audio or a cover downloaded first keep the right name when the video comes later.
+- Items in the sidebar can fold, and the app remembers which ones are folded.
+- Settings is split into sections, with an index on the left to jump to each one.
+- Steadier downloads: long videos no longer stop at the 15-minute mark, resuming after a pause only continues the same file, and a retry that brought more data no longer counts as a failure.
+- The computer stays awake while downloading (you can turn this off in Settings), and you can choose to sleep the computer or quit the app once everything is downloaded.
+- The player has a quality menu with an Auto mode. Changing quality mid-video keeps your place, and the seek bar shows how much of the video has loaded.
+- Click the title or the ⌄ in the player to read the post's whole caption, line breaks kept. The backdrop around the video is now a still, dim layer.
+- Your account's liked posts and collections are kept: they open at once next time, and the app checks for new posts in the background. The first read shows how far it has got. They are sorted by the order you added them by default.
+- Much lighter and faster: lists of thousands of posts scroll smoothly, the app uses far less memory and CPU, and starting the app no longer loads a web page.
+- The pickers on the filter bar no longer stretch wide when the window is narrow.
+
 ## 0.3.28 (2026-12-20)
 
 - Thanh bên gọn hơn, không còn gì thu gọn hay xổ ra: các nhóm luôn mở, và bấm "Kênh đã lưu" là mở trang các kênh.
