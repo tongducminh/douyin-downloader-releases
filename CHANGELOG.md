@@ -1,5 +1,13 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.30 (2026-12-24)
+
+- Danh sách bài đã thích hay đã lưu rất dài được đọc tiếp từ chỗ đã dừng khi bạn mở danh sách khác hoặc tắt app giữa chừng, thay vì đọc lại từ đầu.
+- Trình đọc màn hình đọc dòng trạng thái của danh sách ổn định hơn khi app đang kiểm tra bài mới.
+
+- A very long list of liked or saved posts goes on from where it stopped when you open another list or quit the app part-way, instead of starting over.
+- Screen readers follow a list's status line more steadily while the app checks for new posts.
+
 ## 0.3.29 (2026-12-24)
 
 - Mỗi bài tải riêng được từng thứ: video, âm thanh, nhạc gốc, phụ đề, phụ đề dịch hay ảnh bìa, từ nút "Tải thêm" trên thanh công cụ, trong trình phát và trên thanh chọn nhiều bài.
