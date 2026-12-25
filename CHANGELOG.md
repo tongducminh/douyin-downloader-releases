@@ -1,5 +1,13 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.32 (2026-12-25)
+
+- Trang bạn đang xem không còn bị đứng một lúc khi app tải nhạc gốc ở phía sau.
+- Trong cửa sổ Trình duyệt Douyin, nút Lùi và Tới mờ đi khi không còn trang nào để lùi hay tới.
+
+- The page you are watching no longer freezes for a while when the app downloads original music in the background.
+- In the Douyin Browser window, Back and Forward are dimmed when there is no page to go back or forward to.
+
 ## 0.3.31 (2026-12-25)
 
 - Tải xong video, album, âm thanh, nhạc gốc, ảnh bìa hay phụ đề, app hiện thông báo có nút mở thư mục và chọn sẵn đúng file vừa lưu. Cửa sổ Trình duyệt Douyin cũng có thông báo này.
