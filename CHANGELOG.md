@@ -1,5 +1,17 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.33 (2026-12-26)
+
+- Thông báo của app hiện cả khi trình phát đang toàn màn hình.
+- Đóng trình phát trong lúc video đang được chuyển vào Thùng rác thì trình phát không tự mở lại nữa.
+- Trong Trình duyệt Douyin, bấm một nút nằm trong link chỉ làm đúng việc của nút, không mở luôn link đó.
+- Ở cửa sổ nhỏ, số liệu dưới thẻ, các cột của kiểu xem danh sách và bộ lọc không còn bị cắt.
+
+- The app's notices also show while the player is in full screen.
+- Closing the player while a video is being moved to the Trash no longer makes the player open again.
+- In the Douyin Browser, clicking a button inside a link only does what the button does and no longer opens the link too.
+- In a small window, the figures under a card, the columns of the list view and the filters are no longer cut off.
+
 ## 0.3.32 (2026-12-25)
 
 - Trang bạn đang xem không còn bị đứng một lúc khi app tải nhạc gốc ở phía sau.
