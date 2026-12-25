@@ -1,5 +1,15 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.31 (2026-12-25)
+
+- Tải xong video, album, âm thanh, nhạc gốc, ảnh bìa hay phụ đề, app hiện thông báo có nút mở thư mục và chọn sẵn đúng file vừa lưu. Cửa sổ Trình duyệt Douyin cũng có thông báo này.
+- Mọi loại tải đều có thanh tiến độ, ở thẻ bài, bảng Chi tiết, trình phát và cửa sổ Trình duyệt Douyin.
+- Trên Mac, nút tai nghe trong cửa sổ Trình duyệt Douyin giúp nhạc và video phát tiếp khi cửa sổ của app khác che kín nó.
+
+- When a video, album, audio, original music, cover or subtitle file is saved, a message offers a button that opens its folder with that very file selected. The Douyin Browser window shows it too.
+- Every kind of download shows its progress, on the post's card, in Details, in the player and in the Douyin Browser window.
+- On a Mac, the headphones button in the Douyin Browser window keeps music and video playing while another app's window covers it.
+
 ## 0.3.30 (2026-12-24)
 
 - Danh sách bài đã thích hay đã lưu rất dài được đọc tiếp từ chỗ đã dừng khi bạn mở danh sách khác hoặc tắt app giữa chừng, thay vì đọc lại từ đầu.
