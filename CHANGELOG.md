@@ -1,5 +1,13 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.34 (2026-12-26)
+
+- Trong Trình duyệt Douyin, nút Lùi không còn bị kẹt ở những trang tự chuyển sang trang khác.
+- Đổi ngôn ngữ xong, dòng tóm tắt lượt tải trước ở trang Tải xuống cũng đổi theo.
+
+- In the Douyin Browser, Back no longer gets stuck on pages that forward you to another page.
+- After you change the language, the summary of the last run on the Downloads page changes too.
+
 ## 0.3.33 (2026-12-26)
 
 - Thông báo của app hiện cả khi trình phát đang toàn màn hình.
