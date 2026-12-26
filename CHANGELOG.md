@@ -5,10 +5,12 @@
 - Danh sách chọn chất lượng tải ghi luôn dung lượng ước tính cạnh từng mức, ví dụ "1080P · ~85 MB".
 - Video đang phát không còn dừng hẳn khi trình phát tự lên mức chất lượng cao hơn. Mức mới không phát được thì trình phát quay lại mức cũ, đúng chỗ đang xem.
 - Trên Windows, hình của video đang phát không còn đứng lại vài giây trong khi tiếng vẫn chạy.
+- Trên Mac, video mở nhanh hơn: trình phát không còn bỏ qua nhầm những link đang dùng tốt.
 
 - The download quality list shows about how large each choice is, such as "1080P · ~85 MB".
 - A playing video no longer stops for good when the player moves up to a higher quality. If the new quality doesn't play, the player goes back to the one before it, at the same spot.
 - On Windows, the picture of a playing video no longer stands still for a few seconds while the sound goes on.
+- On a Mac, videos open faster: the player no longer skips links that work.
 
 ## 0.3.34 (2026-12-26)
 
