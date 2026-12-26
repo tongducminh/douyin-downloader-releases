@@ -3,8 +3,10 @@
 ## 0.3.37 (2026-12-27)
 
 - Khi tạm dừng tải, app nói đúng việc sẽ xảy ra: bấm Tiếp tục là tải nốt phần còn lại, không tải lại từ đầu.
+- Mở lại một kênh đã lưu rồi bấm phát thì video chạy sớm hơn: các bài đã có trong danh sách nhận ngay link mới, không phải xin lại.
 
 - When downloads are paused, the app now says what really happens: Resume carries on from where each post stopped, not from the beginning.
+- In a channel you open again, videos start sooner: posts already in the list get their new links at once instead of asking for them when you press play.
 
 ## 0.3.36 (2026-12-26)
 
