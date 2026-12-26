@@ -1,5 +1,13 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.36 (2026-12-26)
+
+- Trong Lịch sử tải, chữ ở các ô lọc không còn bị cắt khi cửa sổ hẹp.
+- Ảnh bìa không tải được thì hiện biểu tượng của bài thay cho khung trống.
+
+- In Download History, the filter menus no longer lose letters in a narrow window.
+- A cover that can't be loaded shows an icon of the post instead of an empty frame.
+
 ## 0.3.35 (2026-12-26)
 
 - Danh sách chọn chất lượng tải ghi luôn dung lượng ước tính cạnh từng mức, ví dụ "1080P · ~85 MB".
