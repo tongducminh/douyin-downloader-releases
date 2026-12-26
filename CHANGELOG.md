@@ -1,5 +1,15 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.35 (2026-12-26)
+
+- Danh sách chọn chất lượng tải ghi luôn dung lượng ước tính cạnh từng mức, ví dụ "1080P · ~85 MB".
+- Video đang phát không còn dừng hẳn khi trình phát tự lên mức chất lượng cao hơn. Mức mới không phát được thì trình phát quay lại mức cũ, đúng chỗ đang xem.
+- Trên Windows, hình của video đang phát không còn đứng lại vài giây trong khi tiếng vẫn chạy.
+
+- The download quality list shows about how large each choice is, such as "1080P · ~85 MB".
+- A playing video no longer stops for good when the player moves up to a higher quality. If the new quality doesn't play, the player goes back to the one before it, at the same spot.
+- On Windows, the picture of a playing video no longer stands still for a few seconds while the sound goes on.
+
 ## 0.3.34 (2026-12-26)
 
 - Trong Trình duyệt Douyin, nút Lùi không còn bị kẹt ở những trang tự chuyển sang trang khác.
