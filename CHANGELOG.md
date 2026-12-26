@@ -4,9 +4,11 @@
 
 - Khi tạm dừng tải, app nói đúng việc sẽ xảy ra: bấm Tiếp tục là tải nốt phần còn lại, không tải lại từ đầu.
 - Mở lại một kênh đã lưu rồi bấm phát thì video chạy sớm hơn: các bài đã có trong danh sách nhận ngay link mới, không phải xin lại.
+- Trong danh sách bài, số lượt thích trên thẻ luôn hiện đủ, không còn mất chữ cuối khi thẻ hẹp.
 
 - When downloads are paused, the app now says what really happens: Resume carries on from where each post stopped, not from the beginning.
 - In a channel you open again, videos start sooner: posts already in the list get their new links at once instead of asking for them when you press play.
+- In lists of posts, the like count on a card always shows whole, no longer losing its last letter on a narrow card.
 
 ## 0.3.36 (2026-12-26)
 
