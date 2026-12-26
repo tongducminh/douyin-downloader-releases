@@ -1,5 +1,11 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.37 (2026-12-27)
+
+- Khi tạm dừng tải, app nói đúng việc sẽ xảy ra: bấm Tiếp tục là tải nốt phần còn lại, không tải lại từ đầu.
+
+- When downloads are paused, the app now says what really happens: Resume carries on from where each post stopped, not from the beginning.
+
 ## 0.3.36 (2026-12-26)
 
 - Trong Lịch sử tải, chữ ở các ô lọc không còn bị cắt khi cửa sổ hẹp.
