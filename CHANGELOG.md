@@ -5,10 +5,14 @@
 - Lướt mục đề xuất trong Trình duyệt Douyin, thanh phía trên giờ có đủ nút Tải, Tải thêm, Xem trong app và chép link cho đúng video đang hiện, và đổi theo khi bạn lướt sang video khác.
 - Album mở đè lên một trang khác trong Trình duyệt Douyin giờ hiện đúng nút Tải album.
 - Trong Trình duyệt Douyin, video bị đứng khi phát lại từ đầu giờ tự chạy tiếp sau khoảng một giây.
+- Mở Trình duyệt Douyin thì video đang phát trong app tạm dừng, và bấm phát trong app thì video trong Trình duyệt Douyin tạm dừng, nên hai bên không còn phát chồng tiếng.
+- Video dài hơn một tiếng hiện thời lượng theo giờ, như 1:02:05, trên thẻ bài, trong danh sách, khung Chi tiết và file xuất ra.
 
 - While you scroll the recommended feed in the Douyin Browser, the bar now has its buttons (Download, Download More, Watch in App, Copy Link) for the video on screen, and they follow as you move to the next one.
 - An album opened over another page in the Douyin Browser now shows Download Album.
 - In the Douyin Browser, a video that gets stuck as it starts over now goes on by itself after about a second.
+- Opening the Douyin Browser pauses the video playing in the app, and playing one in the app pauses the Douyin Browser, so their sound no longer overlaps.
+- Videos longer than an hour show their length in hours, like 1:02:05, on cards, in lists, in Details and in exported files.
 
 ## 0.3.37 (2026-12-27)
 
