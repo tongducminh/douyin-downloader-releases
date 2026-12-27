@@ -1,5 +1,19 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.39 (2026-12-27)
+
+- Video rất dài giờ phát đủ tiếng trong app. Trước đây có video chỉ phát hình, dù file tải về vẫn có tiếng.
+- App có bộ biểu tượng mới, nét đều và rõ hơn ở mọi màn hình, kể cả trên thanh của Trình duyệt Douyin.
+- Nhãn trên thẻ bài và trong lịch sử tải không còn bị cắt chữ hay xuống dòng, ở cả ba kiểu xem.
+- Nhãn "Đã xoá" của bài không còn trên máy giờ rõ chữ, chỉ ảnh bìa mờ đi.
+- Biểu tượng tim và bình luận trên thẻ bài thẳng hàng với con số bên cạnh.
+
+- Very long videos now play with their sound in the app. Until now some showed only the picture, though the downloaded file had its sound.
+- The app has a new set of icons, with even lines that are easier to read on every screen, the Douyin Browser's bar included.
+- Labels on post cards and in the download history are no longer cut short or broken over two lines, in all three views.
+- The "Deleted" label of a post no longer on this computer is easy to read; only its cover is dimmed.
+- The like and comment icons on post cards line up with their numbers.
+
 ## 0.3.38 (2026-12-27)
 
 - Lướt mục đề xuất trong Trình duyệt Douyin, thanh phía trên giờ có đủ nút Tải, Tải thêm, Xem trong app và chép link cho đúng video đang hiện, và đổi theo khi bạn lướt sang video khác.
