@@ -1,5 +1,15 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.38 (2026-12-27)
+
+- Lướt mục đề xuất trong Trình duyệt Douyin, thanh phía trên giờ có đủ nút Tải, Tải thêm, Xem trong app và chép link cho đúng video đang hiện, và đổi theo khi bạn lướt sang video khác.
+- Album mở đè lên một trang khác trong Trình duyệt Douyin giờ hiện đúng nút Tải album.
+- Trong Trình duyệt Douyin, video bị đứng khi phát lại từ đầu giờ tự chạy tiếp sau khoảng một giây.
+
+- While you scroll the recommended feed in the Douyin Browser, the bar now has its buttons (Download, Download More, Watch in App, Copy Link) for the video on screen, and they follow as you move to the next one.
+- An album opened over another page in the Douyin Browser now shows Download Album.
+- In the Douyin Browser, a video that gets stuck as it starts over now goes on by itself after about a second.
+
 ## 0.3.37 (2026-12-27)
 
 - Khi tạm dừng tải, app nói đúng việc sẽ xảy ra: bấm Tiếp tục là tải nốt phần còn lại, không tải lại từ đầu.
