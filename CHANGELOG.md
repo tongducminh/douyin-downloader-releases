@@ -1,5 +1,31 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.40 (2026-12-28)
+
+- Bộ biểu tượng mới, nét tròn, cùng cỡ và cùng độ đậm ở mọi màn hình, kể cả trên thanh của Trình duyệt Douyin.
+- Cả app được căn lại: thanh công cụ, thẻ đầu trang, bộ lọc, danh sách và ảnh bìa thẳng cùng một lề ở mọi cỡ cửa sổ, trên Mac và Windows.
+- Chữ không còn bị cắt ở ô dán link, dòng thông tin dưới ảnh bìa, lý do tải lỗi và thanh bên khi thu hẹp.
+- Khung Chi tiết là một tấm nổi như thanh bên. Thanh cuộn và ô chọn giống nhau trên Mac và Windows.
+- Kéo nhanh Lịch sử tải dạng danh sách không còn làm cả cửa sổ trượt lên.
+- Nút Huỷ tải và nút Tải bài còn thiếu giữ nguyên màu khi rê chuột, nên chữ trên nút luôn rõ. Nút sẫm lại khi bấm.
+- Lịch sử tải và danh sách dài mở nhanh hơn. Khung Chi tiết trượt nhẹ khi mở.
+- Số lượng luôn viết theo ngôn ngữ của app, như 5.400 trong tiếng Việt.
+- Khi trình phát hoặc một bảng đang mở, phím Tab ở lại bên trong; đóng lại thì về đúng chỗ cũ. Các nút nhỏ dễ bấm trúng hơn.
+- Lịch sử tải và Bộ nhớ báo rõ khi đang đọc, hoặc khi macOS đang chờ bạn cho phép đọc thư mục tải, thay vì để trang trống.
+- Thanh chọn bài luôn nằm sát đáy cửa sổ, kể cả khi danh sách chỉ có vài bài.
+
+- New rounded icons, all of one size and weight on every screen, the Douyin Browser's bar included.
+- The whole app is realigned: the toolbar, header cards, filters, lists and covers share the same margins at every window size, on Mac and Windows.
+- Text is no longer cut short in the link field, under covers, in the reason a download failed, or in a narrow sidebar.
+- Details is now a floating panel like the sidebar. Scroll bars and menus look the same on Mac and Windows.
+- Scrolling the download history as a list no longer pushes the whole window up.
+- Cancel Download and Download Missing keep their colour under the pointer, so their text stays readable. Buttons darken when pressed.
+- The download history and long lists open faster. Details slides in as it opens.
+- Counts always follow the app's language, like 5,400 in English.
+- While the player or a dialog is open, Tab stays inside it, and closing it returns you to where you were. Small buttons are easier to hit.
+- Download History and Storage now say when they are still reading, or when macOS is waiting for you to allow access to the download folder, instead of staying blank.
+- The selection bar always sits at the foot of the window, even under a short list.
+
 ## 0.3.39 (2026-12-27)
 
 - Video rất dài giờ phát đủ tiếng trong app. Trước đây có video chỉ phát hình, dù file tải về vẫn có tiếng.
