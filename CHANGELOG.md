@@ -1,5 +1,15 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.43 (2026-12-29)
+
+- Bấm chuột phải vào video ở màn Tải xuống, khung nhỏ Tải xuống, trang Bộ nhớ và trong trình phát để mở menu: Phát, Mở bằng app mặc định, Hiện trong Finder (hoặc File Explorer), Tạo phụ đề, sao chép link, Chuyển vào Thùng rác.
+- Huỷ được riêng một video đang tải, các video khác vẫn tải tiếp.
+- Bỏ được từng bài đã xong hoặc bị lỗi khỏi danh sách; file và lịch sử tải vẫn giữ.
+
+- Right-click a video on the Downloads screen, in the small Downloads panel, on the Storage page or in the player for its menu: Play, Open With Default App, Show in Finder (or File Explorer), Create Subtitles, copy the link, Move to Trash.
+- Cancel one video while it downloads; the others carry on.
+- Remove a finished or failed post from the list one at a time; files and download history stay.
+
 ## 0.3.42 (2026-12-28)
 
 - Danh sách dài không còn dừng sau trang đầu với thông báo yêu cầu không hợp lệ: app đọc tiếp tới hết.
