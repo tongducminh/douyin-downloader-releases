@@ -1,5 +1,15 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.42 (2026-12-28)
+
+- Danh sách dài không còn dừng sau trang đầu với thông báo yêu cầu không hợp lệ: app đọc tiếp tới hết.
+- Khi mạng chậm hoặc máy đang bận, app tự thử đọc danh sách thêm một lần trước khi dừng.
+- Danh sách dài của tài khoản đang đọc dở thì được đọc tiếp từ chỗ cũ khi bấm Thử lại hoặc mở lại app, và được lưu khi đọc xong, kể cả ở lần đọc đầu tiên.
+
+- A long list no longer stops after its first page with a message about an invalid request: the app reads on to the end.
+- On a slow network or a busy computer, the app tries once more to read a list before it stops.
+- A long account list read only part way goes on from where it stopped when you press Try Again or reopen the app, and is kept once read to the end, even on its first read.
+
 ## 0.3.41 (2026-12-28)
 
 - Bấm Tải lại trong Lịch sử tải thì bài hiện ngay ở màn Tải xuống, kèm dòng "Đang lấy link tải…". Lúc đó đã huỷ, tạm dừng hoặc đưa bài lên trước được.
