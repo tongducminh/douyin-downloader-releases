@@ -1,5 +1,27 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.41 (2026-12-28)
+
+- Bấm Tải lại trong Lịch sử tải thì bài hiện ngay ở màn Tải xuống, kèm dòng "Đang lấy link tải…". Lúc đó đã huỷ, tạm dừng hoặc đưa bài lên trước được.
+- Nút Tải video trên thanh của Trình duyệt Douyin đáp lại ngay khi bấm và giữ nguyên màn đang mở ở cửa sổ chính. Bấm tải video thứ hai không còn làm mất video thứ nhất.
+- Các nút khác trên thanh của Trình duyệt Douyin cho thấy app đang làm việc trong lúc chờ đọc trang.
+- Chuyển nhiều bài vào Thùng rác hoặc xoá khỏi lịch sử thì các bài mờ đi ngay, và thanh chọn bài ghi đã làm được bao nhiêu.
+- Bài không đọc được giờ hiện trong mục Lỗi với lý do và nút Thử lại.
+- Khi Douyin tạm từ chối, một lần bấm Thử lại là đủ để app gỡ tạm dừng và tải lại các bài lỗi.
+- Tải lại bài hoặc dán link không còn báo "Douyin đang tạm từ chối yêu cầu của app" chỉ vì trang Douyin vừa mở chưa sẵn sàng.
+- Video đã tải rồi bị xoá file thì thanh của Trình duyệt Douyin lại hiện nút Tải video, thay vì vẫn ghi Đã tải.
+- Đăng xuất và xuất phụ đề đều báo đang làm, thay vì đứng im.
+
+- Download Again in Download History puts the post on the Downloads screen at once, marked "Getting the link…". You can already cancel it, pause it or move it to the front.
+- Download Video on the Douyin Browser's bar answers as soon as you press it and leaves the main window on its screen. Asking for a second video no longer drops the first.
+- The other buttons on the Douyin Browser's bar show that the app is working while it reads the page.
+- When you move many posts to the Trash or remove them from the history, they dim at once and the selection bar counts how many are done.
+- A post that could not be read now appears under Failed, with the reason and a Retry button.
+- When Douyin has refused the app, one press of Try Again now lifts the pause and downloads the failed posts again.
+- Downloading a post again or pasting a link no longer reports "Douyin is refusing the app's requests" just because the Douyin page had only opened.
+- When a downloaded video's file is deleted, the Douyin Browser's bar offers Download Video again instead of still saying Downloaded.
+- Signing out and exporting subtitles now say they are working instead of standing still.
+
 ## 0.3.40 (2026-12-28)
 
 - Bộ biểu tượng mới, nét tròn, cùng cỡ và cùng độ đậm ở mọi màn hình, kể cả trên thanh của Trình duyệt Douyin.
