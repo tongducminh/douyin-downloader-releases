@@ -1,5 +1,13 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.44 (2026-12-30)
+
+- Có thêm cách chép lời Nhanh cho phụ đề, chọn ở Cài đặt › Phụ đề và dịch. Với gói tiếng Trung khoảng 40 MB, video 3 phút chép lời xong trong vài giây, nhưng sai nhiều chữ hơn cách Chính xác. Cách Chính xác vẫn là mặc định.
+- Trên Windows, chép lời bằng cách Chính xác nhanh hơn nhiều lần so với các bản trước.
+
+- A new Fast way to transcribe speech for subtitles, in Settings › Subtitles and Translation. With a Chinese pack of about 40 MB, a 3-minute video is transcribed in a few seconds, but with more wrong words than Accurate. Accurate is still the default.
+- On Windows, Accurate transcription is many times faster than in earlier versions.
+
 ## 0.3.43 (2026-12-29)
 
 - Bấm chuột phải vào video ở màn Tải xuống, khung nhỏ Tải xuống, trang Bộ nhớ và trong trình phát để mở menu: Phát, Mở bằng app mặc định, Hiện trong Finder (hoặc File Explorer), Tạo phụ đề, sao chép link, Chuyển vào Thùng rác.
