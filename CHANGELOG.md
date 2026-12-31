@@ -1,5 +1,13 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.46 (2026-12-31)
+
+- Máy cài mới dùng sẵn cách chép lời Nhanh, chỉ cần tải một gói khoảng 40 MB. Máy đang dùng app giữ nguyên cách đã chọn; đổi ở Cài đặt › Phụ đề và dịch.
+- Cài đặt ghi rõ mỗi cách chép lời dùng gói nào: Nhanh dùng tinyasr, Chính xác dùng Whisper large-v3-turbo.
+
+- New installs start with Fast transcription, which needs only one pack of about 40 MB. If you already use the app, your choice stays as it is; change it in Settings › Subtitles and Translation.
+- Settings now names what each way of transcribing uses: tinyasr for Fast, Whisper large-v3-turbo for Accurate.
+
 ## 0.3.45 (2026-12-31)
 
 - Trang Cài đặt mới: mở ra là tổng quan, mỗi mục một thẻ cho biết đang đặt thế nào, bấm vào để chỉnh.
