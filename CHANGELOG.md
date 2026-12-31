@@ -1,5 +1,15 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.47 (2026-12-31)
+
+- Nút Trang chủ đứng trước cụm nút lùi và tiến. Ở cửa sổ Trình duyệt Douyin, nút Tải lại nằm sau ô đường dẫn.
+- Biểu tượng của nút Kiểm tra cập nhật và Kiểm tra bài mới xoay trong lúc app đang kiểm tra.
+- Khi chưa kiểm tra được bản mới của một gói hỗ trợ, app nói rõ đó là gói nào và vì sao.
+
+- The Home button comes before Back and Forward. In the Douyin Browser window, Reload comes after the address.
+- The icons of Check for Updates and Check for New Posts turn while the app is checking.
+- When the app can't check a support package for updates, it says which one and why.
+
 ## 0.3.46 (2026-12-31)
 
 - Máy cài mới dùng sẵn cách chép lời Nhanh, chỉ cần tải một gói khoảng 40 MB. Máy đang dùng app giữ nguyên cách đã chọn; đổi ở Cài đặt › Phụ đề và dịch.
