@@ -1,5 +1,15 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.45 (2026-12-31)
+
+- Trang Cài đặt mới: mở ra là tổng quan, mỗi mục một thẻ cho biết đang đặt thế nào, bấm vào để chỉnh.
+- Gói chép lời Nhanh tự cập nhật khi có bản mới, không cần chờ bản mới của app. App chạy thử gói mới rồi mới thay, và xoá gói cũ.
+- Nút Kiểm tra cập nhật ở Cài đặt › Gói hỗ trợ xem cả gói chép lời Nhanh.
+
+- A new Settings page: it opens on an overview with a card for each section that tells how it is set; click one to change it.
+- The Fast transcription pack updates itself when a new version is out, without waiting for a new version of the app. The app tries the new pack before it replaces the old one.
+- Check for Updates in Settings › Support Packages also looks at the Fast transcription pack.
+
 ## 0.3.44 (2026-12-30)
 
 - Có thêm cách chép lời Nhanh cho phụ đề, chọn ở Cài đặt › Phụ đề và dịch. Với gói tiếng Trung khoảng 40 MB, video 3 phút chép lời xong trong vài giây, nhưng sai nhiều chữ hơn cách Chính xác. Cách Chính xác vẫn là mặc định.
