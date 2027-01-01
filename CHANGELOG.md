@@ -1,5 +1,13 @@
 # Douyin Downloader – Nhật ký thay đổi / Changelog
 
+## 0.3.48 (2027-01-02)
+
+- Trình phát nhớ vị trí phụ đề “Dưới” sau khi mở lại app.
+- Cập nhật cách chép lời Nhanh: sửa lỗi có lúc mất chữ đầu câu hoặc bỏ trống đoạn nói nhanh.
+
+- The player remembers the “Bottom” subtitle position after you reopen the app.
+- Updated Fast transcription: it could drop the first words of a sentence or leave a stretch of fast speech blank.
+
 ## 0.3.47 (2026-12-31)
 
 - Nút Trang chủ đứng trước cụm nút lùi và tiến. Ở cửa sổ Trình duyệt Douyin, nút Tải lại nằm sau ô đường dẫn.
